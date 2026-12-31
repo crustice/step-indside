@@ -48,14 +48,14 @@ let typingRunId = 0;
 
 // ===== ISI SURAT SCENE 3 =====
 const FINAL_LETTER_CONTENT = {
-  salutation: "Happy New Year, My Favorite Person!",
+  salutation: "happy new year, my good egg!",
   para1:
-    "Terima kasih sudah hadir dan menemani perjalanan sepanjang tahun 2026 ini. Setiap langkah, cerita sederhana, dan tawa yang terbagi membuat tahun ini terasa jauh lebih hangat dan berarti.",
+    "happy new year mihui, another year comes to an end, leaving behind little moments, familiar memories, and stories we didn’t know we’d carry this far. i hope the year ahead is kind to you, filled with good surprises and days that give you something to look forward to.",
   para2:
-    "Dari momen pertama yang manis sampai hari-hari paling spontan dan tak terduga, semua kenangan kecil itu selalu punya tempat istimewa. Terima kasih untuk hal-hal kecil, perhatian tulus, dan kesabaran yang selalu bikin nyaman.",
+    "i’m glad our paths crossed, and even more glad that somewhere along the way, we got to share a few pieces of life with each other. may we never run out of things to laugh about, stories to tell, or reasons to appreciate the people around us.",
   para3:
-    "Untuk tahun 2027, semoga selalu dipenuhi kesehatan, kebahagiaan, hal-hal baik, dan mimpi yang satu per satu terwujud. Mari kita buka lembaran baru ini dengan senyum dan cerita yang lebih indah lagi.",
-  signature: "Always yours",
+    "may this year bring you closer to the life you’ve always hoped for, one little step at a time.",
+  signature: "easton",
 };
 
 // ===== BACKGROUND MUSIC: FADE IN & FADE OUT =====
